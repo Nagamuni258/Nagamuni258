@@ -11,6 +11,10 @@
 # 💻 Tech Stack:
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white)
 
+# 🚀 Projects:
+- **Fitness Tracker** ([quantum-arena](https://github.com/Nagamuni258/quantum-arena)): cheat meal tracking, live training pose detection with the camera, step tracking, water tracking and more. Built with React, TypeScript and Vite.
+- **PotholeWatch** ([visteracsmhackathon](https://github.com/Nagamuni258/visteracsmhackathon)): a 36-hour prototype that detects and reports potholes using on-device camera analysis, GPS logging and cloud sync. Built with TypeScript, TensorFlow Lite and Firebase.
+
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=Nagamuni258&theme=merko&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=Nagamuni258&theme=merko&hide_border=false)<br/>
