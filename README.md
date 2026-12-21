@@ -16,7 +16,7 @@
 - **PotholeWatch** ([visteracsmhackathon](https://github.com/Nagamuni258/visteracsmhackathon)): a 36-hour prototype that detects and reports potholes using on-device camera analysis, GPS logging and cloud sync. Built with TypeScript, TensorFlow Lite and Firebase.
 
 # 📊 GitHub Stats:
-![](https://streak-stats.demolab.com/?user=Nagamuni258&theme=merko&hide_border=false)<br/>
+![](https://streak-stats.demolab.com/?user=Nagamuni258&theme=merko&hide_border=false&v=2)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Nagamuni258&theme=merko&hide_border=false&layout=donut&langs_count=8)
 
 
