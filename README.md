@@ -16,8 +16,8 @@
 - **RoadBump** ([visteracsmhackathon](https://github.com/Nagamuni258/visteracsmhackathon)): an Android app that warns drivers about potholes, speed breakers and metal plates before they reach them. It has a live hazard map, bump detection with the phone's motion sensor, spoken warnings with the screen off, and English, Hindi and Telugu. It began as a 36-hour hackathon prototype. Built with React, Capacitor, Java, Node.js, Express and MongoDB.
 
 # 📊 GitHub Stats:
-![](https://streak-stats.demolab.com/?user=Nagamuni258&theme=merko&hide_border=false&v=2)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Nagamuni258&theme=merko&hide_border=false&layout=donut&langs_count=8)
+![Total contributions, current streak and longest streak](cards/streak.svg)<br/>
+![Most used languages](cards/languages.svg)
 
 
 

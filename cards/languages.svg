@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="205" viewBox="0 0 495 205" role="img" aria-label="Most used languages: HTML 37.1%, JavaScript 34.2%, TypeScript 11.7%, Dart 5.2%, Java 3.8%, Python 3.8%, CSS 3.0%, C++ 1.2%">
+<style>text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#68b587}.n{font-size:30px;font-weight:700;fill:#abd200}.t{font-size:14px;font-weight:600;fill:#b7d364}.h{font-size:17px;font-weight:600;fill:#abd200}.s{font-size:12px}.u{font-size:10px;opacity:.75}</style>
+<rect x=".5" y=".5" width="494" height="204" rx="6" fill="#0a0f0b" stroke="#2b3b2f"/>
+<text class="h" x="25" y="36">Most Used Languages</text>
+<circle cx="30" cy="68" r="5" fill="#e34c26"/><text class="s" x="42" y="72">HTML 37.1%</text>
+<circle cx="185" cy="68" r="5" fill="#f1e05a"/><text class="s" x="197" y="72">JavaScript 34.2%</text>
+<circle cx="30" cy="97" r="5" fill="#3178c6"/><text class="s" x="42" y="101">TypeScript 11.7%</text>
+<circle cx="185" cy="97" r="5" fill="#00B4AB"/><text class="s" x="197" y="101">Dart 5.2%</text>
+<circle cx="30" cy="126" r="5" fill="#b07219"/><text class="s" x="42" y="130">Java 3.8%</text>
+<circle cx="185" cy="126" r="5" fill="#3572A5"/><text class="s" x="197" y="130">Python 3.8%</text>
+<circle cx="30" cy="155" r="5" fill="#663399"/><text class="s" x="42" y="159">CSS 3.0%</text>
+<circle cx="185" cy="155" r="5" fill="#f34b7d"/><text class="s" x="197" y="159">C++ 1.2%</text>
+<circle cx="405" cy="105" r="42" fill="none" stroke="#e34c26" stroke-width="16" stroke-dasharray="97.89 263.89" stroke-dashoffset="0.00" transform="rotate(-90 405 105)"/>
+<circle cx="405" cy="105" r="42" fill="none" stroke="#f1e05a" stroke-width="16" stroke-dasharray="90.20 263.89" stroke-dashoffset="-97.89" transform="rotate(-90 405 105)"/>
+<circle cx="405" cy="105" r="42" fill="none" stroke="#3178c6" stroke-width="16" stroke-dasharray="30.95 263.89" stroke-dashoffset="-188.09" transform="rotate(-90 405 105)"/>
+<circle cx="405" cy="105" r="42" fill="none" stroke="#00B4AB" stroke-width="16" stroke-dasharray="13.69 263.89" stroke-dashoffset="-219.04" transform="rotate(-90 405 105)"/>
+<circle cx="405" cy="105" r="42" fill="none" stroke="#b07219" stroke-width="16" stroke-dasharray="10.02 263.89" stroke-dashoffset="-232.73" transform="rotate(-90 405 105)"/>
+<circle cx="405" cy="105" r="42" fill="none" stroke="#3572A5" stroke-width="16" stroke-dasharray="10.00 263.89" stroke-dashoffset="-242.74" transform="rotate(-90 405 105)"/>
+<circle cx="405" cy="105" r="42" fill="none" stroke="#663399" stroke-width="16" stroke-dasharray="7.98 263.89" stroke-dashoffset="-252.74" transform="rotate(-90 405 105)"/>
+<circle cx="405" cy="105" r="42" fill="none" stroke="#f34b7d" stroke-width="16" stroke-dasharray="3.17 263.89" stroke-dashoffset="-260.72" transform="rotate(-90 405 105)"/>
+<text class="u" x="480" y="195" text-anchor="end">Updated 22 Dec 2026</text>
+</svg>
